@@ -12,8 +12,8 @@
 <link rel="search" type="application/opensearchdescription+xml" title="lsfusion erp documentation" href="/opensearch.xml">
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.13.24/dist/katex.min.css" integrity="sha384-odtC+0UGzzFL/6PNoE8rX/SPcQDXBJ+uRepguP4QkPCm2LBxH3FA3y+fKSiJ+AmM" crossorigin="anonymous"><link rel="stylesheet" href="/assets/css/styles.58cf8dea.css">
-<script src="/assets/js/runtime~main.602f6566.js" defer="defer"></script>
-<script src="/assets/js/main.aa0cb159.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.1396267a.js" defer="defer"></script>
+<script src="/assets/js/main.4f45c425.js" defer="defer"></script>
 </head>
 <body class="navigation-with-keyboard">
 <svg style="display: none;"><defs>
@@ -119,7 +119,7 @@
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="скрипт-1">Скрипт<a href="#скрипт-1" class="hash-link" aria-label="Direct link to Скрипт" title="Direct link to Скрипт" translate="no">​</a></h3>
 <p>Для построения графика можно использовать 2 переменные:</p>
 <ul>
-<li class="">valueScatter(<em>&#x27;код параметра&#x27;, STRING ключ параметрa</em>)<!-- -->
+<li class=""><strong>valueScatter</strong>(<em>&#x27;код параметра&#x27;, STRING ключ параметрa</em>)<!-- -->
 <ul>
 <li class=""><em>код параметра</em> - код, указанный на вкладке <strong>Показатели</strong></li>
 <li class=""><em>ключ параметра</em> - это может быть явно указанное
@@ -127,7 +127,7 @@
 <li class=""><em>обязательная переменная</em>. Это значение параметра графика, т.е. переменная, для которой с помощью кода на языке lsFusion нужно указать, как система должна вычислять значение по каждому ключу графика. Значение переменной является числом, значение же ключа параметра должно быть приведено к типу STRING. По умолчанию на графике значение переменной отображается по возрастанию значений ключа. Если ключ буквенный, то значения идут по алфавиту, если числовой, значения ключа упорядочены также по принципу алфавита, например порядок по возрастанию чисел 2,5,10,15,6 будет:10, 15, 2,5,6. Поэтому в случаях, когда фактический порядок значений ключа по возрастанию противоречит описанному, например, ключом являются дни недели или месяцы, то для указания правильного порядка ключей на графике используется параметр orderScatter.</li>
 </ul>
 </li>
-<li class="">orderScatter(<em>&#x27;код параметра&#x27;, STRING ключ параметрa</em>) - переменная, которая определяет порядок отображения
+<li class=""><strong>orderScatter</strong>(<em>&#x27;код параметра&#x27;, STRING ключ параметрa</em>) - переменная, которая определяет порядок отображения
 параметра в графике. <em>Код параметра</em> и <em>ключ параметрa</em> должны соответствовать тем, которые указаны для переменной <strong>valueScatter</strong>, для которой определяется порядок.</li>
 </ul>
 <p><img decoding="async" loading="lazy" alt=")" src="/assets/images/633913265-46e9840a3432d0e80c6cd88cffabb63b.png" width="1599" height="596" class="img_ev3q"><br>
